@@ -1,0 +1,7 @@
+# Plantilla de configuración de conexión a MySQL 8.4
+# Copiar este archivo como db.properties y completar con las credenciales reales.
+# El archivo db.properties está excluido del control de versiones en .gitignore.
+
+db.url=jdbc:mysql://localhost:3306/grupo3_compraventa?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Madrid&characterEncoding=UTF-8
+db.user=app_grupo3
+db.password=CAMBIAR_PASSWORD

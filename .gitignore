@@ -1,0 +1,19 @@
+# Maven y compilados
+target/
+*.war
+*.ear
+
+# Eclipse / IDE
+.classpath
+.project
+.settings/
+.metadata/
+*.iml
+.idea/
+
+# Credenciales reales (usar db.properties.example como plantilla)
+src/main/resources/db.properties
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
